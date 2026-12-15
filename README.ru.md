@@ -10,11 +10,11 @@
 
 [**SlotLedger**](https://github.com/ilyazheprog/slotledger/blob/main/README.ru.md) · Python, FastAPI, PostgreSQL
 
-Сто клиентов пытаются забронировать студию и камеру на один час. Можно повторить запрос победителя и проверить, как при неудачном переносе сохраняется прежняя бронь. [Посмотреть стенд](https://github.com/ilyazheprog/slotledger/blob/main/docs/race.png)
+Сто клиентов пытаются забронировать студию и камеру на один час. Можно повторить запрос победителя и проверить, как при неудачном переносе сохраняется прежняя бронь. [Найти победителя среди 100 клиентов](https://ilyazheprog.com/cases/slotledger#demo) · [Скриншот стенда](https://github.com/ilyazheprog/slotledger/blob/main/docs/race.png)
 
 [**PgTrial**](https://github.com/ilyazheprog/pgtrial/blob/main/README.ru.md) · Go, PostgreSQL
 
-На кодах ответов из этого эксперимента сравниваю поиск квитанций с составным индексом и без него. В репозитории есть планы запросов, исходные замеры и контрольный прогон. [Посмотреть отчёт](https://github.com/ilyazheprog/pgtrial/blob/main/examples/report.png)
+На кодах ответов из этого эксперимента сравниваю поиск квитанций с составным индексом и без него. В репозитории есть планы запросов, исходные замеры и контрольный прогон. [Сравнить замеры в браузере](https://ilyazheprog.com/cases/pgtrial#demo) · [Посмотреть отчёт](https://github.com/ilyazheprog/pgtrial/blob/main/examples/report.png)
 
 ## Почта с подтверждением отправки
 
