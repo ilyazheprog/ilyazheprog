@@ -6,7 +6,17 @@ I build Python APIs, Telegram bots and CRM integrations. I like working on the p
 
 **Remote only · UTC+7** &nbsp; [hello@ilyazheprog.com](mailto:hello@ilyazheprog.com)
 
-## Selected projects
+## From a booking race to a database experiment
+
+[**SlotLedger**](https://github.com/ilyazheprog/slotledger) · Python, FastAPI, PostgreSQL
+
+100 clients try to reserve one studio and one camera. Run the race, replay the winning request and check that a failed reschedule preserves the original booking. [See the booking lab](https://github.com/ilyazheprog/slotledger/blob/main/docs/race.png)
+
+[**PgTrial**](https://github.com/ilyazheprog/pgtrial) · Go, PostgreSQL
+
+Take the status codes from that race and replay receipt lookups with and without a composite index. The report includes raw timings, query plans and a control run to measure noise. [See the report](https://github.com/ilyazheprog/pgtrial/blob/main/examples/report.png)
+
+## More projects
 
 ### [Why](https://github.com/ilyazheprog/why) · Go, Linux
 

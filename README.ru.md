@@ -6,7 +6,17 @@
 
 **Только удалённо · UTC+7** &nbsp; [hello@ilyazheprog.com](mailto:hello@ilyazheprog.com)
 
-## Избранные проекты
+## От гонки за бронь до эксперимента с базой
+
+[**SlotLedger**](https://github.com/ilyazheprog/slotledger/blob/main/README.ru.md) · Python, FastAPI, PostgreSQL
+
+Сто клиентов пытаются забронировать студию и камеру на один час. Можно повторить запрос победителя и проверить, как при неудачном переносе сохраняется прежняя бронь. [Посмотреть стенд](https://github.com/ilyazheprog/slotledger/blob/main/docs/race.png)
+
+[**PgTrial**](https://github.com/ilyazheprog/pgtrial/blob/main/README.ru.md) · Go, PostgreSQL
+
+На кодах ответов из этого эксперимента сравниваю поиск квитанций с составным индексом и без него. В репозитории есть планы запросов, исходные замеры и контрольный прогон. [Посмотреть отчёт](https://github.com/ilyazheprog/pgtrial/blob/main/examples/report.png)
+
+## Другие проекты
 
 ### [Why](https://github.com/ilyazheprog/why) · Go, Linux
 
