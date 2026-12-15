@@ -16,6 +16,12 @@
 
 На кодах ответов из этого эксперимента сравниваю поиск квитанций с составным индексом и без него. В репозитории есть планы запросов, исходные замеры и контрольный прогон. [Посмотреть отчёт](https://github.com/ilyazheprog/pgtrial/blob/main/examples/report.png)
 
+## Почта с подтверждением отправки
+
+[**Mailu MCP**](https://github.com/ilyazheprog/mailu-mcp/blob/main/README.ru.md) · TypeScript, Python, IMAP, SMTP
+
+Помощник подготовил ответ, вы его подписали, а затем время встречи изменилось. [Попробуйте отправить письмо после правки](https://ilyazheprog.com/cases/mailu-mcp#demo) и проверьте, как сервер отреагирует на старую подпись.
+
 ## Другие проекты
 
 ### [Why](https://github.com/ilyazheprog/why) · Go, Linux

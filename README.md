@@ -16,6 +16,12 @@ I build Python APIs, Telegram bots and CRM integrations. I like working on the p
 
 Take the status codes from that race and replay receipt lookups with and without a composite index. The report includes raw timings, query plans and a control run to measure noise. [See the report](https://github.com/ilyazheprog/pgtrial/blob/main/examples/report.png)
 
+## A mailbox with human approval
+
+[**Mailu MCP**](https://github.com/ilyazheprog/mailu-mcp) · TypeScript, Python, IMAP, SMTP
+
+An assistant drafts a reply. You sign it, then the meeting time changes. [Try sending the edited message](https://ilyazheprog.com/en/cases/mailu-mcp#demo) and see why the signature needs to match the exact revision.
+
 ## More projects
 
 ### [Why](https://github.com/ilyazheprog/why) · Go, Linux
