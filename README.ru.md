@@ -1,6 +1,6 @@
 [![Илья Женецкий · Python-разработчик](assets/header.svg)](https://ilyazheprog.com)
 
-[English](README.md) · **Русский** &nbsp; / &nbsp; [Портфолио](https://ilyazheprog.com) · [Резюме](https://ilyazheprog.com/cv) · [Telegram](https://t.me/ilyazheprog)
+[English](README.md) · **Русский** &nbsp; / &nbsp; [Портфолио](https://ilyazheprog.com) · [Резюме](https://ilyazheprog.com/cv) · [Написать бесплатно](https://t.me/ilyazheprog_blog?direct)
 
 Пишу API на Python, разрабатываю Telegram-ботов и интегрирую их с CRM. Мне особенно интересны задачи, которые проявляются после запуска. Что будет, если клиент нажмёт кнопку дважды, сервер перезапустится или вчерашнее событие придёт сегодня?
 

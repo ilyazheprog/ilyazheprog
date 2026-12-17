@@ -1,6 +1,6 @@
 [![Ilya Zhenetskij · Python backend developer](assets/header.svg)](https://ilyazheprog.com/en)
 
-**English** · [Русский](https://github.com/ilyazheprog/ilyazheprog/blob/main/README.ru.md) &nbsp; / &nbsp; [Portfolio](https://ilyazheprog.com/en) · [Résumé](https://ilyazheprog.com/en/cv) · [Telegram](https://t.me/ilyazheprog)
+**English** · [Русский](https://github.com/ilyazheprog/ilyazheprog/blob/main/README.ru.md) &nbsp; / &nbsp; [Portfolio](https://ilyazheprog.com/en) · [Résumé](https://ilyazheprog.com/en/cv) · [Message me](https://t.me/ilyazheprog_blog?direct)
 
 I build Python APIs, Telegram bots and CRM integrations. I like working on the part that gets tricky after launch. What happens when a customer taps twice, a server restarts or a webhook arrives a day late?
 
